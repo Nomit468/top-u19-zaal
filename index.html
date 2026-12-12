@@ -251,16 +251,16 @@ footer { color: var(--muted); font-size: 12px; padding-block: 0 32px; }
   </section>
 
   <section class="notes" id="kern">
-    <h3>Wat opvalt na zes zaalwedstrijden</h3>
+    <h3>Wat opvalt na zeven zaalwedstrijden</h3>
     <ul>
-      <li><b>Twee competitiezeges op rij.</b> 25–28 bij DOS '46 en 27–20 tegen LDODK. TOP scoorde in 35% en 37% van de aanvallen, de beste cijfers van de zaal.</li>
-      <li><b>Balverlies maakt het verschil.</b> In de drie zeges verloor TOP de bal even vaak of minder vaak dan de tegenstander, in de twee nederlagen waarin het geregistreerd is vaker. Tegen LDODK in de competitie eindigde maar 8% van de aanvallen in balverlies, bij LDODK 26%.</li>
-      <li><b>De rebound blijft een zwak punt, maar beslist niet alles.</b> In de nederlagen pakte de tegenstander 60%, 66% en 76% van de eigen rebounds. LDODK pakte er in de competitie 65% en schoot 116 keer tegen 101, en toch won TOP ruim, door beter te schieten (27% tegen 17% per schot) en de bal vast te houden.</li>
-      <li><b>Spelhervattingen tellen zwaar.</b> Tegen Unitas kwamen 6 van de 14 goals uit strafworpen en vrije worpen, tegen DOS '46 8 van de 28 en tegen LDODK 7 van de 27.</li>
-      <li><b>Het tempo ligt hoger.</b> Gemiddeld 75 aanvallen per wedstrijd, tegen 59 op het veld.</li>
-      <li><b>Meer schoten raken de korf dan op het veld.</b> 70% tegen 64%, in de vijf wedstrijden waarin het geregistreerd is.</li>
+      <li><b>Drie competitiezeges op rij.</b> 25–28 bij DOS '46, 27–20 tegen LDODK en 11–21 bij DVO. In de competitie staat TOP nu op 3 gewonnen en 2 verloren.</li>
+      <li><b>Balverlies maakt het verschil.</b> In alle vier de zeges verloor TOP de bal even vaak of minder vaak dan de tegenstander, in de twee nederlagen waarin het geregistreerd is vaker. Over de zes wedstrijden waarin het geregistreerd is: TOP 18%, tegenstanders 22%.</li>
+      <li><b>Tegen DVO ging de reboundstrijd voor het eerst in de competitie naar TOP.</b> 51% tegen 41%, en daardoor 107 schoten tegen 77. DVO scoorde in maar 16% van de aanvallen, het laagste van alle tegenstanders.</li>
+      <li><b>Verder blijft de rebound een zwak punt.</b> In de nederlagen pakte de tegenstander 60%, 66% en 76% van de eigen rebounds. Dat het tegen DOS '46 en LDODK toch goed ging, kwam door beter schieten en de bal vasthouden.</li>
+      <li><b>Spelhervattingen tellen zwaar.</b> Tegen Unitas kwamen 6 van de 14 goals uit strafworpen en vrije worpen, tegen DOS '46 8 van de 28, tegen LDODK 7 van de 27 en tegen DVO 5 van de 21.</li>
+      <li><b>Hoger tempo, en meer schoten raken de korf dan op het veld.</b> Gemiddeld 74 aanvallen per wedstrijd (veld 59), en 71% van de veldschoten raakt de korf (veld 64%).</li>
     </ul>
-    <p class="caveat">De eerste wedstrijd tegen LDODK (oktober) en die tegen PKC waren oefenwedstrijden; Unitas, GG, DOS '46 en LDODK (november) waren competitie. Kies Competitie bovenaan om alleen de competitie te zien.</p>
+    <p class="caveat">De eerste wedstrijd tegen LDODK (oktober) en die tegen PKC waren oefenwedstrijden; de andere vijf waren competitie. Kies Competitie bovenaan om alleen de competitie te zien.</p>
   </section>
 
   <section id="wedstrijden">
@@ -341,7 +341,7 @@ footer { color: var(--muted); font-size: 12px; padding-block: 0 32px; }
   <section class="notes">
     <h3>Zo lees je dit</h3>
     <ul>
-      <li>De eerste wedstrijd tegen LDODK (oktober) en die tegen PKC waren oefenwedstrijden; Unitas, GG, DOS '46 en de tweede wedstrijd tegen LDODK (november) competitiewedstrijden. "Alle wedstrijden" telt beide mee; "Competitie" alleen de competitie.</li>
+      <li>De eerste wedstrijd tegen LDODK (oktober) en die tegen PKC waren oefenwedstrijden; Unitas, GG, DOS '46, de tweede wedstrijd tegen LDODK (november) en DVO competitiewedstrijden. "Alle wedstrijden" telt beide mee; "Competitie" alleen de competitie.</li>
       <li>Mats speelde niet tegen DOS '46. Vak Mats bestond toen uit Boaz, Christian, Floor en Sofie.</li>
       <li>Alle cijfers komen uit Checkout en zijn per wedstrijd overgenomen. Checkout zelf toont geen totalen over meerdere wedstrijden; die zijn hier opgeteld.</li>
       <li>Met schotklok moet de aanval binnen 25 seconden de korf raken. "Korf geraakt" betekent: het schot raakte de korf maar ging er niet in. Samen met de goals is dat het deel dat de schotklok opnieuw laat lopen.</li>
@@ -361,7 +361,7 @@ footer { color: var(--muted); font-size: 12px; padding-block: 0 32px; }
 <script>
 // Spelers: [3m g,a, 6m g,a, 9m g,a, zonder positie g,a, strafworp g,a, vrije worp g,a, rebound g,a]
 // gkm per vak: [goal, korf geraakt, mis] over schoten met positie
-const UPDATED = "30 november 2026";
+const UPDATED = "12 december 2026";
 const MATCHES = [
   { id: "ldodk", type: "oefen", opp: "LDODK/Rinsma Modeplein", short: "LDODK", venue: "thuis", gf: 27, ga: 17,
     top: { att: 79, goals: 27, shots: 105, bv: 13, rw: 40, rn: 78 },
@@ -472,7 +472,25 @@ const MATCHES = [
       ["Floor",     "gido", [0,0, 1,2, 0,11, 0,0, 0,0, 2,4, 4,12]],
       ["Gido",      "gido", [0,0, 1,4, 3,10, 0,0, 0,0, 0,0, 3,10]],
       ["Noah",      "gido", [2,6, 2,3, 1,2,  0,0, 1,1, 0,0, 3,6]],
-      ["Yana",      "gido", [0,1, 0,2, 0,0,  0,0, 0,0, 0,0, 1,3]] ] }
+      ["Yana",      "gido", [0,1, 0,2, 0,0,  0,0, 0,0, 0,0, 1,3]] ] },
+  { id: "dvo", type: "competitie", opp: "DVO/Transus", short: "DVO", venue: "uit", gf: 21, ga: 11,
+    top: { att: 71, goals: 21, shots: 107, bv: 8, rw: 44, rn: 86 },
+    tgn: { att: 69, goals: 11, shots: 77, bv: 19, rw: 27, rn: 66 },
+    vak: {
+      mats: { att: 29, goals: 11, shots: 46, bv: 3, rw: 20, rn: 35, oAtt: 42, oGoals: 6, oShots: 49, oBv: 12, gkm: [10, 25, 10] },
+      gido: { att: 42, goals: 10, shots: 61, bv: 5, rw: 24, rn: 51, oAtt: 27, oGoals: 5, oShots: 28, oBv: 7, gkm: [6, 35, 16] } },
+    players: [
+      ["Christian", "mats", [0,0, 1,1, 0,0,  0,0, 0,0, 0,0, 0,0]],
+      ["Floor",     "mats", [3,3, 0,3, 0,5,  0,0, 0,0, 0,0, 6,8]],
+      ["Mats",      "mats", [0,2, 2,4, 2,17, 0,0, 1,1, 0,0, 9,19]],
+      ["Sofie",     "mats", [0,1, 0,1, 2,8,  0,0, 0,0, 0,0, 5,8]],
+      ["Aimée",     "gido", [0,0, 0,0, 0,1,  0,0, 0,0, 0,0, 0,1]],
+      ["Boaz",      "gido", [0,0, 0,1, 0,1,  0,0, 0,0, 0,0, 1,2]],
+      ["Gido",      "gido", [0,0, 0,4, 2,13, 0,0, 2,2, 0,0, 8,15]],
+      ["Juul",      "gido", [0,3, 2,3, 1,14, 0,0, 2,2, 0,0, 9,17]],
+      ["Noah",      "gido", [0,3, 0,5, 0,2,  0,0, 0,0, 0,0, 5,10]],
+      ["Ramon",     "gido", [1,1, 0,0, 0,0,  0,0, 0,0, 0,0, 0,0]],
+      ["Yana",      "gido", [0,0, 0,4, 0,2,  0,0, 0,0, 0,0, 1,6]] ] }
 ];
 // Veldseizoen najaar 2026, vijf wedstrijden (opgeteld uit Checkout)
 const VELD = {
